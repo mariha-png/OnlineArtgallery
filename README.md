@@ -1,114 +1,93 @@
 <div align="center">
 
-# 🎨 Online Art Gallery
+# 👋 Hi, I'm Mariha Ashfaq
 
-A modern and responsive **Online Art Gallery** web application developed using **ASP.NET MVC**, **C#**, **Entity Framework**, **SQL Server**, and **Bootstrap**.
+### 💜 Frontend Developer | Angular • Flutter • Laravel
 
-![ASP.NET MVC](https://img.shields.io/badge/ASP.NET-MVC-blue?style=for-the-badge)
-![C#](https://img.shields.io/badge/C%23-Programming-purple?style=for-the-badge)
-![SQL Server](https://img.shields.io/badge/SQL-Server-red?style=for-the-badge)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-5-blueviolet?style=for-the-badge)
-![License](https://img.shields.io/badge/Status-Completed-success?style=for-the-badge)
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&color=BB86FC&center=true&vCenter=true&width=700&lines=Software+Engineering+Student;Frontend+Developer;Angular+%7C+Flutter+%7C+Laravel;Building+Beautiful+Applications+💜" />
 
 </div>
 
 ---
 
-# 📖 About Project
+## 💜 About Me
 
-Online Art Gallery is a web application that allows users to browse beautiful artworks, view detailed information, manage their shopping cart, and securely place orders through a user-friendly interface.
-
----
-
-# ✨ Features
-
-- 🎨 Browse Art Collection
-- 🖼️ Artwork Details
-- 🔍 Search Artworks
-- 🛒 Shopping Cart
-- ❤️ Wishlist
-- 👤 User Registration & Login
-- 💳 Checkout System
-- 📞 Contact Page
-- 📱 Fully Responsive Design
+- 🎓 Software Engineering Student
+- 💻 Frontend Developer
+- 🚀 Passionate about creating modern web & mobile apps
+- 🌱 Currently learning Advanced Angular & Flutter
+- 📍 Pakistan
 
 ---
 
-# 🛠 Technologies Used
+## 🛠 Tech Stack
 
-- ASP.NET MVC
-- C#
-- Entity Framework
-- SQL Server
-- HTML5
-- CSS3
-- Bootstrap
-- JavaScript
-- jQuery
+<p align="center">
+
+<img src="https://skillicons.dev/icons?i=html,css,bootstrap,javascript,jquery,angular,flutter,dart,laravel,mysql,firebase,git,github,vscode"/>
+
+</p>
 
 ---
 
-# 📂 Project Structure
+## 📊 GitHub Stats
 
-```text
-OnlineArtGallery/
-│
-├── Controllers/
-├── Models/
-├── Views/
-├── Content/
-├── Scripts/
-├── Images/
-├── App_Data/
-└── Web.config
-```
+<p align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=mariha-png&show_icons=true&theme=tokyonight&hide_border=true"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mariha-png&layout=compact&theme=tokyonight&hide_border=true"/>
+
+</p>
 
 ---
 
-# 📸 Screenshots
+## 🚀 Featured Projects
 
-> Add screenshots here
-
-- 🏠 Home Page
-- 🎨 Gallery
-- 🖼️ Product Details
-- 🛒 Shopping Cart
-- 💳 Checkout
-- 👤 Login/Register
-- ⚙️ Admin Panel
+| 🚀 Project | 💻 Technology |
+|------------|--------------|
+| 🌍 TravelEase | Flutter + Firebase |
+| 💼 Job Portal | Laravel + MySQL |
+| 🎨 Online Art Gallery | ASP.NET MVC |
+| ⚡ Angular CRUD | Angular |
+| 📚 Flutter Book Store | Flutter |
 
 ---
 
-# 🚀 Getting Started
+## 📚 Currently Learning
 
-### Clone Repository
-
-```bash
-git clone https://github.com/mariha-png/OnlineArtgallery.git
-```
-
-### Open Project
-
-- Open Visual Studio
-- Restore NuGet Packages
-- Configure SQL Server Connection String
-- Run the Project
+- Angular
+- Flutter
+- Firebase
+- UI / UX Design
+- Clean Architecture
 
 ---
 
-# 💻 Developer
+## 📫 Connect With Me
 
-### 👩‍💻 Mariha Ashfaq
+<p align="center">
 
-**Software Engineering Student**  
-**Frontend Developer**
+<a href="https://github.com/mariha-png">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-GitHub: https://github.com/mariha-png
+<a href="mailto:your-email@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+</p>
 
 ---
 
 <div align="center">
 
-⭐ If you like this project, don't forget to star the repository!
+### 🌸 Thanks for Visiting My Profile 🌸
+
+![](https://capsule-render.vercel.app/api?type=waving&height=120&color=gradient&customColorList=12,20,24&section=footer)
 
 </div>
